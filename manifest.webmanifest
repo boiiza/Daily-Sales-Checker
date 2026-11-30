@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "Ice & Achaar Manager",
+  "short_name": "Ice & Achaar",
+  "description": "Offline-first sales, stock and expense manager for a small business.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0d1520",
+  "theme_color": "#101925",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
